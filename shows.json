@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 09:34",
+ "updated": "2026-12-14 09:37",
  "from": "2026-12-14",
  "to": "2026-12-20",
  "shows": [
@@ -30,6 +30,11 @@
   },
   {
    "date": "2026-12-17",
+   "venue": "Dingbatz",
+   "band": "Murphy's Law"
+  },
+  {
+   "date": "2026-12-17",
    "venue": "Roxy",
    "band": "Kingdom of Giants"
   },
@@ -40,6 +45,11 @@
   },
   {
    "date": "2026-12-18",
+   "venue": "Dingbatz",
+   "band": "That Metal Show Annual Holiday Bash 2026"
+  },
+  {
+   "date": "2026-12-18",
    "venue": "Roxy",
    "band": "Sunami"
   },
@@ -47,6 +57,11 @@
    "date": "2026-12-18",
    "venue": "Whisky",
    "band": "VIO-LENCE"
+  },
+  {
+   "date": "2026-12-19",
+   "venue": "Dingbatz",
+   "band": "Township Rebellion"
   },
   {
    "date": "2026-12-19",
@@ -67,6 +82,7 @@
  "status": {
   "whisky": "43 found, 7 this week",
   "roxy": "52 found, 5 this week",
-  "viper": "4 found, 0 this week"
+  "viper": "4 found, 0 this week",
+  "dingbatz": "8 found, 3 this week"
  }
 }
