@@ -1,5 +1,5 @@
-name: Sunset Strip shows
-# Every night: grab this week's shows at the Whisky, Roxy and Viper Room and save shows.json.
+name: Rock club shows
+# Every night: grab this week's shows at the Whisky, Roxy, Viper Room and Dingbatz and save shows.json.
 # The This Day in Rock TV downloads that file over Wi-Fi.
 on:
   schedule:

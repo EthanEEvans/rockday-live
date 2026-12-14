@@ -1,4 +1,4 @@
-"""Grab this week's shows at the Sunset Strip clubs (Whisky, Roxy, Viper Room) and write shows.json.
+"""Grab this week's shows at the rock clubs (Whisky, Roxy, Viper Room, Dingbatz) and write shows.json.
 
 Runs on GitHub every night (see .github/workflows/shows.yml). The TV downloads
 the result over Wi-Fi, so when a club changes its website we fix this file, not the TV.
@@ -22,6 +22,8 @@ VENUES = [
      "json": "https://aegwebprod.blob.core.windows.net/json/events/81/events.json"},
     # Viper Room's own site refuses GitHub's servers, so use its Songkick listing (has structured event data)
     {"key": "viper",  "name": "Viper Room", "url": "https://www.songkick.com/venues/48-viper-room"},
+    # New Jersey
+    {"key": "dingbatz", "name": "Dingbatz", "url": "https://www.songkick.com/venues/33708-dingbatz"},
 ]
 # The Rainbow is left out: its site lists no dates (its posters are the Whisky's shows - same owners).
 
