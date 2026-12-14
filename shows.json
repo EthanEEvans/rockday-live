@@ -1,0 +1,72 @@
+{
+ "updated": "2026-12-14 09:22",
+ "from": "2026-12-14",
+ "to": "2026-12-20",
+ "shows": [
+  {
+   "date": "2026-12-14",
+   "venue": "Roxy",
+   "band": "French Police"
+  },
+  {
+   "date": "2026-12-14",
+   "venue": "Whisky",
+   "band": "OOF TATATA featuring Jason Momoa"
+  },
+  {
+   "date": "2026-12-15",
+   "venue": "Roxy",
+   "band": "French Police"
+  },
+  {
+   "date": "2026-12-16",
+   "venue": "Roxy",
+   "band": "Joey Cash"
+  },
+  {
+   "date": "2026-12-16",
+   "venue": "Whisky",
+   "band": "Eyes Set To Kill"
+  },
+  {
+   "date": "2026-12-17",
+   "venue": "Roxy",
+   "band": "Kingdom of Giants"
+  },
+  {
+   "date": "2026-12-17",
+   "venue": "Whisky",
+   "band": "Gene Loves Jezebel"
+  },
+  {
+   "date": "2026-12-18",
+   "venue": "Roxy",
+   "band": "Sunami"
+  },
+  {
+   "date": "2026-12-18",
+   "venue": "Whisky",
+   "band": "VIO-LENCE"
+  },
+  {
+   "date": "2026-12-19",
+   "venue": "Whisky",
+   "band": "ARENA (The Duran Duran Experience)"
+  },
+  {
+   "date": "2026-12-19",
+   "venue": "Whisky",
+   "band": "fiveALIVE"
+  },
+  {
+   "date": "2026-12-20",
+   "venue": "Whisky",
+   "band": "Cowboy Sweetheart"
+  }
+ ],
+ "status": {
+  "whisky": "43 found, 7 this week",
+  "roxy": "52 found, 5 this week",
+  "viper": "4 found, 0 this week"
+ }
+}
