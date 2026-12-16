@@ -1,18 +1,8 @@
 {
- "updated": "2026-12-14 09:37",
- "from": "2026-12-14",
- "to": "2026-12-20",
+ "updated": "2026-12-15 20:21",
+ "from": "2026-12-15",
+ "to": "2026-12-21",
  "shows": [
-  {
-   "date": "2026-12-14",
-   "venue": "Roxy",
-   "band": "French Police"
-  },
-  {
-   "date": "2026-12-14",
-   "venue": "Whisky",
-   "band": "OOF TATATA featuring Jason Momoa"
-  },
   {
    "date": "2026-12-15",
    "venue": "Roxy",
@@ -66,12 +56,12 @@
   {
    "date": "2026-12-19",
    "venue": "Whisky",
-   "band": "ARENA (The Duran Duran Experience)"
+   "band": "fiveALIVE"
   },
   {
    "date": "2026-12-19",
    "venue": "Whisky",
-   "band": "fiveALIVE"
+   "band": "ARENA (The Duran Duran Experience)"
   },
   {
    "date": "2026-12-20",
@@ -80,8 +70,8 @@
   }
  ],
  "status": {
-  "whisky": "43 found, 7 this week",
-  "roxy": "52 found, 5 this week",
+  "whisky": "43 found, 6 this week",
+  "roxy": "54 found, 4 this week",
   "viper": "4 found, 0 this week",
   "dingbatz": "8 found, 3 this week"
  }
