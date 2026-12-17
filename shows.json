@@ -1,18 +1,8 @@
 {
- "updated": "2026-12-16 11:29",
- "from": "2026-12-16",
- "to": "2026-12-22",
+ "updated": "2026-12-17 07:51",
+ "from": "2026-12-17",
+ "to": "2026-12-23",
  "shows": [
-  {
-   "date": "2026-12-16",
-   "venue": "Roxy",
-   "band": "Joey Cash"
-  },
-  {
-   "date": "2026-12-16",
-   "venue": "Whisky",
-   "band": "Eyes Set To Kill"
-  },
   {
    "date": "2026-12-17",
    "venue": "Dingbatz",
@@ -51,12 +41,12 @@
   {
    "date": "2026-12-19",
    "venue": "Whisky",
-   "band": "ARENA (The Duran Duran Experience)"
+   "band": "fiveALIVE"
   },
   {
    "date": "2026-12-19",
    "venue": "Whisky",
-   "band": "fiveALIVE"
+   "band": "ARENA (The Duran Duran Experience)"
   },
   {
    "date": "2026-12-20",
@@ -70,8 +60,8 @@
   }
  ],
  "status": {
-  "whisky": "43 found, 7 this week",
-  "roxy": "54 found, 3 this week",
+  "whisky": "43 found, 6 this week",
+  "roxy": "53 found, 2 this week",
   "viper": "4 found, 0 this week",
   "dingbatz": "8 found, 3 this week"
  }
