@@ -1,23 +1,8 @@
 {
- "updated": "2026-12-17 07:51",
- "from": "2026-12-17",
- "to": "2026-12-23",
+ "updated": "2026-12-18 07:48",
+ "from": "2026-12-18",
+ "to": "2026-12-24",
  "shows": [
-  {
-   "date": "2026-12-17",
-   "venue": "Dingbatz",
-   "band": "Murphy's Law"
-  },
-  {
-   "date": "2026-12-17",
-   "venue": "Roxy",
-   "band": "Kingdom of Giants"
-  },
-  {
-   "date": "2026-12-17",
-   "venue": "Whisky",
-   "band": "Gene Loves Jezebel"
-  },
   {
    "date": "2026-12-18",
    "venue": "Dingbatz",
@@ -60,9 +45,9 @@
   }
  ],
  "status": {
-  "whisky": "43 found, 6 this week",
-  "roxy": "53 found, 2 this week",
+  "whisky": "43 found, 5 this week",
+  "roxy": "52 found, 1 this week",
   "viper": "4 found, 0 this week",
-  "dingbatz": "8 found, 3 this week"
+  "dingbatz": "8 found, 2 this week"
  }
 }
