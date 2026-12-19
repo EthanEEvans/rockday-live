@@ -1,23 +1,8 @@
 {
- "updated": "2026-12-18 07:48",
- "from": "2026-12-18",
- "to": "2026-12-24",
+ "updated": "2026-12-19 07:00",
+ "from": "2026-12-19",
+ "to": "2026-12-25",
  "shows": [
-  {
-   "date": "2026-12-18",
-   "venue": "Dingbatz",
-   "band": "That Metal Show Annual Holiday Bash 2026"
-  },
-  {
-   "date": "2026-12-18",
-   "venue": "Roxy",
-   "band": "Sunami"
-  },
-  {
-   "date": "2026-12-18",
-   "venue": "Whisky",
-   "band": "VIO-LENCE"
-  },
   {
    "date": "2026-12-19",
    "venue": "Dingbatz",
@@ -45,9 +30,9 @@
   }
  ],
  "status": {
-  "whisky": "43 found, 5 this week",
-  "roxy": "52 found, 1 this week",
+  "whisky": "43 found, 4 this week",
+  "roxy": "52 found, 0 this week",
   "viper": "4 found, 0 this week",
-  "dingbatz": "8 found, 2 this week"
+  "dingbatz": "8 found, 1 this week"
  }
 }
