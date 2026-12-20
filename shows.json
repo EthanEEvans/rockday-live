@@ -1,23 +1,8 @@
 {
- "updated": "2026-12-19 07:00",
- "from": "2026-12-19",
- "to": "2026-12-25",
+ "updated": "2026-12-20 07:17",
+ "from": "2026-12-20",
+ "to": "2026-12-26",
  "shows": [
-  {
-   "date": "2026-12-19",
-   "venue": "Dingbatz",
-   "band": "Township Rebellion"
-  },
-  {
-   "date": "2026-12-19",
-   "venue": "Whisky",
-   "band": "fiveALIVE"
-  },
-  {
-   "date": "2026-12-19",
-   "venue": "Whisky",
-   "band": "ARENA (The Duran Duran Experience)"
-  },
   {
    "date": "2026-12-20",
    "venue": "Whisky",
@@ -27,12 +12,17 @@
    "date": "2026-12-22",
    "venue": "Whisky",
    "band": "Ultimate Jam Night"
+  },
+  {
+   "date": "2026-12-26",
+   "venue": "Whisky",
+   "band": "The Atomic Punks - Van Halen Tribute"
   }
  ],
  "status": {
-  "whisky": "43 found, 4 this week",
+  "whisky": "43 found, 3 this week",
   "roxy": "52 found, 0 this week",
   "viper": "4 found, 0 this week",
-  "dingbatz": "8 found, 1 this week"
+  "dingbatz": "8 found, 0 this week"
  }
 }
