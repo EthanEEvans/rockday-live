@@ -1,16 +1,36 @@
 {
- "updated": "2026-12-22 08:49",
- "from": "2026-12-22",
- "to": "2026-12-28",
+ "updated": "2026-12-23 08:39",
+ "from": "2026-12-23",
+ "to": "2026-12-29",
  "shows": [
+  {
+   "date": "2026-12-26",
+   "venue": "Whisky",
+   "band": "The Atomic Punks - Van Halen Tribute"
+  },
   {
    "date": "2026-12-27",
    "venue": "Dingbatz",
    "band": "Severed"
+  },
+  {
+   "date": "2026-12-27",
+   "venue": "Whisky",
+   "band": "Lynch Mob"
+  },
+  {
+   "date": "2026-12-28",
+   "venue": "Whisky",
+   "band": "Enuff Z'Nuff"
+  },
+  {
+   "date": "2026-12-29",
+   "venue": "Whisky",
+   "band": "White Lion"
   }
  ],
  "status": {
-  "whisky": "load failed: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.whiskyagogo.com/calendar/\", waiting until \"domcontentloaded\"\n",
+  "whisky": "43 found, 4 this week",
   "roxy": "52 found, 0 this week",
   "viper": "4 found, 0 this week",
   "dingbatz": "8 found, 1 this week"
