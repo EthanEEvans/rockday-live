@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23 08:39",
- "from": "2026-12-23",
- "to": "2026-12-29",
+ "updated": "2026-12-24 08:30",
+ "from": "2026-12-24",
+ "to": "2026-12-30",
  "shows": [
   {
    "date": "2026-12-26",
@@ -27,10 +27,15 @@
    "date": "2026-12-29",
    "venue": "Whisky",
    "band": "White Lion"
+  },
+  {
+   "date": "2026-12-30",
+   "venue": "Whisky",
+   "band": "Faster Pussycat"
   }
  ],
  "status": {
-  "whisky": "43 found, 4 this week",
+  "whisky": "43 found, 5 this week",
   "roxy": "52 found, 0 this week",
   "viper": "4 found, 0 this week",
   "dingbatz": "8 found, 1 this week"
