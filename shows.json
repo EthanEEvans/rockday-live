@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24 08:30",
- "from": "2026-12-24",
- "to": "2026-12-30",
+ "updated": "2026-12-25 08:37",
+ "from": "2026-12-25",
+ "to": "2026-12-31",
  "shows": [
   {
    "date": "2026-12-26",
@@ -32,11 +32,21 @@
    "date": "2026-12-30",
    "venue": "Whisky",
    "band": "Faster Pussycat"
+  },
+  {
+   "date": "2026-12-31",
+   "venue": "Roxy",
+   "band": "Swamp Dogg-NYE Party to Cure Parkinson's Disease"
+  },
+  {
+   "date": "2026-12-31",
+   "venue": "Whisky",
+   "band": "L.A. Guns"
   }
  ],
  "status": {
-  "whisky": "43 found, 5 this week",
-  "roxy": "52 found, 0 this week",
+  "whisky": "43 found, 6 this week",
+  "roxy": "52 found, 1 this week",
   "viper": "4 found, 0 this week",
   "dingbatz": "8 found, 1 this week"
  }
