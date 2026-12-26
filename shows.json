@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25 08:37",
- "from": "2026-12-25",
- "to": "2026-12-31",
+ "updated": "2026-12-26 07:43",
+ "from": "2026-12-26",
+ "to": "2027-01-01",
  "shows": [
   {
    "date": "2026-12-26",
@@ -42,10 +42,15 @@
    "date": "2026-12-31",
    "venue": "Whisky",
    "band": "L.A. Guns"
+  },
+  {
+   "date": "2027-01-01",
+   "venue": "Whisky",
+   "band": "MicroMania Midget Wrestling at Whisky a Go Go"
   }
  ],
  "status": {
-  "whisky": "43 found, 6 this week",
+  "whisky": "43 found, 7 this week",
   "roxy": "52 found, 1 this week",
   "viper": "4 found, 0 this week",
   "dingbatz": "8 found, 1 this week"
