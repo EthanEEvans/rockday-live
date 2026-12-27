@@ -1,13 +1,8 @@
 {
- "updated": "2026-12-26 07:43",
- "from": "2026-12-26",
- "to": "2027-01-01",
+ "updated": "2026-12-27 08:13",
+ "from": "2026-12-27",
+ "to": "2027-01-02",
  "shows": [
-  {
-   "date": "2026-12-26",
-   "venue": "Whisky",
-   "band": "The Atomic Punks - Van Halen Tribute"
-  },
   {
    "date": "2026-12-27",
    "venue": "Dingbatz",
@@ -47,12 +42,27 @@
    "date": "2027-01-01",
    "venue": "Whisky",
    "band": "MicroMania Midget Wrestling at Whisky a Go Go"
+  },
+  {
+   "date": "2027-01-02",
+   "venue": "Dingbatz",
+   "band": "chemical-x"
+  },
+  {
+   "date": "2027-01-02",
+   "venue": "Dingbatz",
+   "band": "Chemical X"
+  },
+  {
+   "date": "2027-01-02",
+   "venue": "Whisky",
+   "band": "Robby Krieger of The Doors"
   }
  ],
  "status": {
   "whisky": "43 found, 7 this week",
   "roxy": "52 found, 1 this week",
   "viper": "4 found, 0 this week",
-  "dingbatz": "8 found, 1 this week"
+  "dingbatz": "8 found, 3 this week"
  }
 }
