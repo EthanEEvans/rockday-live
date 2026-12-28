@@ -1,47 +1,12 @@
 {
- "updated": "2026-12-27 08:13",
- "from": "2026-12-27",
- "to": "2027-01-02",
+ "updated": "2026-12-28 12:02",
+ "from": "2026-12-28",
+ "to": "2027-01-03",
  "shows": [
-  {
-   "date": "2026-12-27",
-   "venue": "Dingbatz",
-   "band": "Severed"
-  },
-  {
-   "date": "2026-12-27",
-   "venue": "Whisky",
-   "band": "Lynch Mob"
-  },
-  {
-   "date": "2026-12-28",
-   "venue": "Whisky",
-   "band": "Enuff Z'Nuff"
-  },
-  {
-   "date": "2026-12-29",
-   "venue": "Whisky",
-   "band": "White Lion"
-  },
-  {
-   "date": "2026-12-30",
-   "venue": "Whisky",
-   "band": "Faster Pussycat"
-  },
   {
    "date": "2026-12-31",
    "venue": "Roxy",
    "band": "Swamp Dogg-NYE Party to Cure Parkinson's Disease"
-  },
-  {
-   "date": "2026-12-31",
-   "venue": "Whisky",
-   "band": "L.A. Guns"
-  },
-  {
-   "date": "2027-01-01",
-   "venue": "Whisky",
-   "band": "MicroMania Midget Wrestling at Whisky a Go Go"
   },
   {
    "date": "2027-01-02",
@@ -52,17 +17,12 @@
    "date": "2027-01-02",
    "venue": "Dingbatz",
    "band": "Chemical X"
-  },
-  {
-   "date": "2027-01-02",
-   "venue": "Whisky",
-   "band": "Robby Krieger of The Doors"
   }
  ],
  "status": {
-  "whisky": "43 found, 7 this week",
+  "whisky": "load failed: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.whiskyagogo.com/calendar/\", waiting until \"domcontentloaded\"\n",
   "roxy": "52 found, 1 this week",
   "viper": "4 found, 0 this week",
-  "dingbatz": "8 found, 3 this week"
+  "dingbatz": "8 found, 2 this week"
  }
 }
