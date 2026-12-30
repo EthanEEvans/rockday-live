@@ -1,13 +1,8 @@
 {
- "updated": "2026-12-29 09:18",
- "from": "2026-12-29",
- "to": "2027-01-04",
+ "updated": "2026-12-30 13:17",
+ "from": "2026-12-30",
+ "to": "2027-01-05",
  "shows": [
-  {
-   "date": "2026-12-29",
-   "venue": "Whisky",
-   "band": "White Lion"
-  },
   {
    "date": "2026-12-30",
    "venue": "Whisky",
@@ -45,7 +40,7 @@
   }
  ],
  "status": {
-  "whisky": "43 found, 5 this week",
+  "whisky": "43 found, 4 this week",
   "roxy": "52 found, 1 this week",
   "viper": "4 found, 0 this week",
   "dingbatz": "8 found, 2 this week"
