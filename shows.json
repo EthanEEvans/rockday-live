@@ -1,18 +1,8 @@
 {
- "updated": "2026-12-31 09:14",
- "from": "2026-12-31",
- "to": "2027-01-06",
+ "updated": "2027-01-01 09:26",
+ "from": "2027-01-01",
+ "to": "2027-01-07",
  "shows": [
-  {
-   "date": "2026-12-31",
-   "venue": "Roxy",
-   "band": "Swamp Dogg-NYE Party to Cure Parkinson's Disease"
-  },
-  {
-   "date": "2026-12-31",
-   "venue": "Whisky",
-   "band": "L.A. Guns"
-  },
   {
    "date": "2027-01-01",
    "venue": "Whisky",
@@ -32,11 +22,16 @@
    "date": "2027-01-02",
    "venue": "Whisky",
    "band": "Robby Krieger of The Doors"
+  },
+  {
+   "date": "2027-01-07",
+   "venue": "Whisky",
+   "band": "The Deadicated Project (Tribute to The Gratef..."
   }
  ],
  "status": {
   "whisky": "43 found, 3 this week",
-  "roxy": "52 found, 1 this week",
+  "roxy": "51 found, 0 this week",
   "viper": "4 found, 0 this week",
   "dingbatz": "8 found, 2 this week"
  }
