@@ -1,13 +1,8 @@
 {
- "updated": "2027-01-01 09:26",
- "from": "2027-01-01",
- "to": "2027-01-07",
+ "updated": "2027-01-02 08:18",
+ "from": "2027-01-02",
+ "to": "2027-01-08",
  "shows": [
-  {
-   "date": "2027-01-01",
-   "venue": "Whisky",
-   "band": "MicroMania Midget Wrestling at Whisky a Go Go"
-  },
   {
    "date": "2027-01-02",
    "venue": "Dingbatz",
@@ -27,11 +22,21 @@
    "date": "2027-01-07",
    "venue": "Whisky",
    "band": "The Deadicated Project (Tribute to The Gratef..."
+  },
+  {
+   "date": "2027-01-08",
+   "venue": "Roxy",
+   "band": "Three Bad Jacks"
+  },
+  {
+   "date": "2027-01-08",
+   "venue": "Whisky",
+   "band": "93FEETOFSMOKE"
   }
  ],
  "status": {
   "whisky": "43 found, 3 this week",
-  "roxy": "51 found, 0 this week",
+  "roxy": "51 found, 1 this week",
   "viper": "4 found, 0 this week",
   "dingbatz": "8 found, 2 this week"
  }
